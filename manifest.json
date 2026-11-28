@@ -1,11 +1,11 @@
 {
-  "version": "3.0.1-ota1",
+  "version": "3.0.2-1",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "3cb262b4b7527d8326b4c34d7b33dc452662a83e6ba8fef5da1ec853e2811a93",
+  "sha256": "b250b4864146162a0cda5ae55fecbc5226b7530453a8fee33b1d516ea07e7fc6",
   "parts": [
-    "bundles/3.0.1-ota1/part-001.b64",
-    "bundles/3.0.1-ota1/part-002.b64"
+    "bundles/3.0.2-1/part-001.b64",
+    "bundles/3.0.2-1/part-002.b64"
   ]
 }
