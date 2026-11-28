@@ -1,11 +1,11 @@
 {
-  "version": "3.0.2-1",
+  "version": "3.0.4",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "b250b4864146162a0cda5ae55fecbc5226b7530453a8fee33b1d516ea07e7fc6",
+  "sha256": "adb9a0263a7bfe9ff46b38c49ed625f56c74acc9ba5cb4ab840c756386ef4f69",
   "parts": [
-    "bundles/3.0.2-1/part-001.b64",
-    "bundles/3.0.2-1/part-002.b64"
+    "bundles/3.0.4/part-001.b64",
+    "bundles/3.0.4/part-002.b64"
   ]
 }
