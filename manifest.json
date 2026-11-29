@@ -1,14 +1,21 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "7ee6e19149ce5b4402df317655801b5607cf53e8a23d026851644bafa2ec3d56",
+  "sha256": "71f9f5de7afbb15e9a4514af76128e49bee42a05bfdb1c0306c09cd0e82379e0",
   "parts": [
-    "bundles/3.0.8/part-001.b64",
-    "bundles/3.0.8/part-002.b64"
+    "bundles/3.0.9/part-001.b64",
+    "bundles/3.0.9/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.9",
+      "date": "2026-11-29",
+      "notes": [
+        "Coins, gems, and chests sit along a virtual route and appear ahead on a free walk. Reaching one buzzes, plays a sound, pops, and adds XP. A streak and a fast pace multiply it. The chip shows how far the next reward is."
+      ]
+    },
     {
       "version": "3.0.8",
       "date": "2026-11-29",
