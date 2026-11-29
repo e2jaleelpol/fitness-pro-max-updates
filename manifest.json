@@ -1,14 +1,27 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "d667e9396921b7dc75fbc5d4ccc519a711ff4fc0b628608dc1e83b98c9dff69e",
+  "sha256": "0a66982d8730e0b9de727bf43fe3605e1a401227a43215580255673146098fcd",
   "parts": [
-    "bundles/3.0.12/part-001.b64",
-    "bundles/3.0.12/part-002.b64"
+    "bundles/3.0.13/part-001.b64",
+    "bundles/3.0.13/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.13",
+      "date": "2026-11-29",
+      "notes": [
+        "Workout opens with four big starts: Outdoor walk, Run, Treadmill, and Record. Record is freestyle: tap it and go. World routes sit below, easy first and hard last.",
+        "The live workout bar floats above the screen edge, with Time, Miles, Steps and Cal in the same tiles as Home.",
+        "Before an outdoor start, one tap switches Walk and Cycling. Cycling is the default only after you choose it. Walk stays the default.",
+        "A ride uses the phone's motion sensor for cadence and GPS for the path and the distance. Calories use a cycling MET. The activity is labelled Cycling.",
+        "Appearance is Volt, White, or Lime. Colours are Runathon or Strava orange. Settings is grouped, and updates apply by themselves, even during a walk.",
+        "During a workout, swipe the stats bar right for the next song and left for the previous one. The map still pans on its own.",
+        "Virtual routes follow real OpenStreetMap paths. Your position moves from steps times stride, with the distance you have covered, what is left, and an ETA."
+      ]
+    },
     {
       "version": "3.0.12",
       "date": "2026-11-29",
