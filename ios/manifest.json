@@ -1,0 +1,217 @@
+{
+  "version": "3.0.20",
+  "runtimeVersion": "3.0.0",
+  "channel": "production",
+  "encoding": "gzip+base64",
+  "sha256": "de2fa56283285963f8bae10e539ae6a22e24b39679aa1fe8ff8c5140eefc118e",
+  "parts": [
+    "../bundles/ios/3.0.20/part-001.b64",
+    "../bundles/ios/3.0.20/part-002.b64"
+  ],
+  "changelog": [
+    {
+      "version": "3.0.20",
+      "date": "2026-11-30",
+      "notes": [
+        "Workout settings during a walk or ride sit below the iPhone status bar. Close with the X, the Back to workout button, a swipe down, or the Android back button.",
+        "The finish screen keeps Done and the close button below the status bar, and the confetti no longer lingers at the top.",
+        "Rides say Ride report, the Today rings show even at zero, quest targets match their titles, and one-word names show one initial.",
+        "The Activity tab no longer shows a Back link.",
+        "The app version now shows only in Settings, as a Version row."
+      ]
+    },
+    {
+      "version": "3.0.19",
+      "date": "2026-11-29",
+      "notes": [
+        "Cycling starts with two choices: Outdoor ride and Indoor gym bike.",
+        "Cycling has its own routes, from about 10 miles to an 80 mile extreme ride. Progress uses a cycling pace, and checkpoints use military names.",
+        "The sprint-shoe R appears on the main headers and the About screen."
+      ]
+    },
+    {
+      "version": "3.0.18",
+      "date": "2026-11-29",
+      "notes": [
+        "Daily quests change with the date and scale to your step goal.",
+        "Profile shows a first set of badges earned from real walks, with a progress bar and an unlock.",
+        "Cycling can be an outdoor ride or a gym bike. Checkpoints use military names, and your level shows a rank.",
+        "Home adds BMI and a monthly weight chart after the existing cards. Countdown, splits and the finish use the existing beeps. Voice cues cover the split, halfway, almost there, the goal and a rank-up."
+      ]
+    },
+    {
+      "version": "3.0.17",
+      "date": "2026-11-29",
+      "notes": [
+        "A cycling workout is labelled Cycling (Outdoor ride) or Cycling (Gym bike), with a bike icon.",
+        "Activities under half a mile stay saved but are left off the list and the activity totals.",
+        "Activity stats sit above the history. The leaderboard shows only you."
+      ]
+    },
+    {
+      "version": "3.0.16",
+      "date": "2026-11-29",
+      "notes": [
+        "The four tabs share the full width of the bar. Each icon sits in a rounded pill, with its label underneath.",
+        "A downloaded update applies while the app is open. If a walk is in progress it is saved first and continues after the reload."
+      ]
+    },
+    {
+      "version": "3.0.15",
+      "date": "2026-11-29",
+      "notes": [
+        "The bottom tabs are easier to hit. The bar is taller, the icons are larger, and each tab fills its slot.",
+        "Back, close, menu, and expand buttons stay at least 48dp, including on smaller phones."
+      ]
+    },
+    {
+      "version": "3.0.14",
+      "date": "2026-11-29",
+      "notes": [
+        "The live workout is a full-screen map with a stats card, a start bar, and an in-workout settings grid.",
+        "Expand the card for a big timer. Finish with a short Nice work celebration, then the summary.",
+        "Stats refresh once a second. GPS stays off for treadmill and virtual routes, and slows down when you stand still."
+      ]
+    },
+    {
+      "version": "3.0.13",
+      "date": "2026-11-29",
+      "notes": [
+        "Workout opens with four big starts: Outdoor walk, Run, Treadmill, and Record. Record is freestyle: tap it and go. World routes sit below, easy first and hard last.",
+        "The live workout bar floats above the screen edge, with Time, Miles, Steps and Cal in the same tiles as Home.",
+        "Before an outdoor start, one tap switches Walk and Cycling. Cycling is the default only after you choose it. Walk stays the default.",
+        "A ride uses the phone's motion sensor for cadence and GPS for the path and the distance. Calories use a cycling MET. The activity is labelled Cycling.",
+        "Appearance is Volt, White, or Lime. Colours are Runathon or Strava orange. Settings is grouped, and updates apply by themselves, even during a walk.",
+        "During a workout, swipe the stats bar right for the next song and left for the previous one. The map still pans on its own.",
+        "Virtual routes follow real OpenStreetMap paths. Your position moves from steps times stride, with the distance you have covered, what is left, and an ETA."
+      ]
+    },
+    {
+      "version": "3.0.12",
+      "date": "2026-11-29",
+      "notes": [
+        "A live walk starts as a slim volt strip. Tap the handle to expand it. The route progress is a thin line, and the tabs stay hidden until the walk ends.",
+        "The finish screen has a sticky X and Done. Either one, or the Android back button, saves the walk and opens Summary.",
+        "Settings has Diagnostics, with a shareable report of permissions, sensors, GPS fixes, step sources, and the session log."
+      ]
+    },
+    {
+      "version": "3.0.11",
+      "date": "2026-11-29",
+      "notes": [
+        "Workout opens on the World routes, with the featured row and the route cards already expanded. Start sits under them, and recent activities stay folded at the bottom.",
+        "Treadmill and virtual routes use the step sensors only. An outdoor walk uses GPS to draw the path, and the distance still comes from steps times stride.",
+        "With no network the map draws the route itself, tiles you already viewed stay cached, and the update check stays quiet."
+      ]
+    },
+    {
+      "version": "3.0.10",
+      "date": "2026-11-29",
+      "notes": [
+        "World is one mixed list of routes, popular first, with small filters.",
+        "An update restarts itself after it is verified, and waits if a walk is in progress.",
+        "Workout starts with a big Start and an activity picker, then recent activities, then routes. Tabs are Summary, Workout, Activity, and Profile.",
+        "A finished walk shows in Activity, Workout, and Profile, and opens with its path, stats, splits, and calories. Continue resumes an unfinished walk.",
+        "Profile shows lifetime miles, steps, calories, time, workouts, and the longest walk, plus 100, 500, and 1000 mile badges.",
+        "Insights and a weight chart are worked out on the phone.",
+        "Steps, distance, calories, and time each have their own colour, and the route line runs from volt through orange to pink."
+      ]
+    },
+    {
+      "version": "3.0.9",
+      "date": "2026-11-29",
+      "notes": [
+        "Coins, gems, and chests sit along a virtual route and appear ahead on a free walk. Reaching one buzzes, plays a sound, pops, and adds XP. A streak and a fast pace multiply it. The chip shows how far the next reward is."
+      ]
+    },
+    {
+      "version": "3.0.8",
+      "date": "2026-11-29",
+      "notes": [
+        "Virtual routes include landmark walks across Europe and Pakistan, including Paris, Rome, London, Barcelona, Amsterdam, Berlin, Prague, Kraków, Poznań, the Swiss Alps, and Santorini. Cards show a hero, a flag, and a country filter.",
+        "A walk still starts with the map off, the same as 3.0.7.2. Steps and time record if the map or location is unavailable.",
+        "The map is a detailed street map with names, parks, places, and buildings. Virtual routes follow real footpaths, and a free walk draws the GPS trail.",
+        "Record starts a free GPS walk. On the new app install, steps and GPS keep going with the screen off. The finish screen and a saved walk can edit the report and export a debug file.",
+        "Settings has Calibrate sensors, with a clear success check when the phone is held still or after 20 outdoor steps.",
+        "Stats let you move through days, weeks, months, and years of stored steps.",
+        "An update shows its download progress and restarts onto the new version when you are not in a walk.",
+        "Calories are labeled cal. A live walk shows cal burned so far, including when the panel is minimised.",
+        "Record starts a free GPS walk. The finish screen can edit the report and export a debug file."
+      ]
+    },
+    {
+      "version": "3.0.7.1",
+      "date": "2026-11-29",
+      "notes": [
+        "Walk, Run, and Treadmill start a walk again. Virtual routes opens the route list instead of Home.",
+        "If the 3D map fails, the walk stays on a flat map. If the map fails entirely, steps, time, and distance keep recording."
+      ]
+    },
+    {
+      "version": "3.0.7",
+      "date": "2026-11-29",
+      "notes": [
+        "New Summary home page with today's steps, distance, sessions, awards, and trends.",
+        "Live walks use a full-screen map, a collapsible stats sheet, and a finish screen with route highlights."
+      ]
+    },
+    {
+      "version": "3.0.6",
+      "date": "2026-11-29",
+      "notes": [
+        "Home now shows every step from today, including ones taken outside a walk.",
+        "The number updates while the app is open and catches up when you come back.",
+        "A walk still shows only the steps since you pressed Start. Those steps are already inside the home total."
+      ]
+    },
+    {
+      "version": "3.0.5",
+      "date": "2026-11-28",
+      "notes": [
+        "The Volt look: black screens, a volt-to-teal accent, and thin line icons.",
+        "A walk now has a large Pause, then Resume and Finish. Finish asks before it ends the walk.",
+        "Steps and GPS stop when you pause or finish. The phone notification that you updated goes away on its own.",
+        "Route cards show miles, time, and calories at a brisk 3.7 mph. A live calorie count runs during the walk.",
+        "Settings has an Update Log. A What's new sheet appears once after an update.",
+        "The bell lists update notes, and the phone can show one local notification per version."
+      ]
+    },
+    {
+      "version": "3.0.4",
+      "date": "2026-11-28",
+      "notes": [
+        "Local play: XP, a level, a streak, three daily quests, badges, and a practice league of simulated walkers.",
+        "No hearts, and nothing you earned is taken away.",
+        "The in-app name is Runathon."
+      ]
+    },
+    {
+      "version": "3.0.3",
+      "date": "2026-11-28",
+      "notes": [
+        "A route opens a pre-walk screen. Tracking starts after Start and a countdown.",
+        "Pause freezes the marker. Stop asks, then you can save or discard.",
+        "Virtual walks follow the landmark line and show speed, pace, and the next landmark.",
+        "The step service runs only during a walk. Treadmill mode does not use GPS.",
+        "Poland is not a default place or a bundled route."
+      ]
+    },
+    {
+      "version": "3.0.2-1",
+      "date": "2026-11-28",
+      "notes": [
+        "Profile and Settings, with the plan, body, walks, sound, and updates grouped together.",
+        "Power Minute: a timed faster minute you can turn off.",
+        "This version installs over 3.0.1, including 3.0.1-ota1."
+      ]
+    },
+    {
+      "version": "3.0.1",
+      "date": "2026-11-28",
+      "notes": [
+        "The installable Runathon app, package app.fortytwo.fitness.",
+        "Updates download in small text parts, then check the file before they are kept."
+      ]
+    }
+  ]
+}
