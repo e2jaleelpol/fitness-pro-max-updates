@@ -1,14 +1,25 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "492db6920a9acb654859cf55952bff67247885cb55f37a9614e5cf94ac5f7052",
+  "sha256": "60f3e3fde4667cab3295cdf4be7639664261534cefc094d98b50029a00bb973a",
   "parts": [
-    "bundles/3.0.19/part-001.b64",
-    "bundles/3.0.19/part-002.b64"
+    "bundles/3.0.20/part-001.b64",
+    "bundles/3.0.20/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.20",
+      "date": "2026-11-30",
+      "notes": [
+        "Workout settings during a walk or ride sit below the iPhone status bar. Close with the X, the Back to workout button, a swipe down, or the Android back button.",
+        "The finish screen keeps Done and the close button below the status bar, and the confetti no longer lingers at the top.",
+        "Rides say Ride report, the Today rings show even at zero, quest targets match their titles, and one-word names show one initial.",
+        "The Activity tab no longer shows a Back link.",
+        "The app version now shows only in Settings, as a Version row."
+      ]
+    },
     {
       "version": "3.0.19",
       "date": "2026-11-29",
