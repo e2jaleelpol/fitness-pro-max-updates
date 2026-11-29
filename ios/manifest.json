@@ -1,14 +1,24 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "9f2f416be45658b7d4672e943bff63692a2c9a51b6e3a0176cd52aae6ded0f56",
+  "sha256": "4d338991c3445724e1bcb72d697c20c3a80949157e793cb9afb7abe0761cbe9e",
   "parts": [
-    "../bundles/ios/3.0.24/part-001.b64",
-    "../bundles/ios/3.0.24/part-002.b64"
+    "../bundles/ios/3.0.25/part-001.b64",
+    "../bundles/ios/3.0.25/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.25",
+      "date": "2026-11-30",
+      "notes": [
+        "Run Global replaces World in Workout: 14 real walks, from Rome, Istanbul, Paris and Lahore to Makkah, Petra, the Great Wall and the last 100 km of the Camino. Each has a photo card, a story and its distance in miles and km.",
+        "Walk them on a new dark 3D map with a glowing lime route, numbered milestone flags, landmark photo pins and your R moving along with every step. Switch 2D/3D, zoom, recenter, see the whole route, or turn on satellite.",
+        "Collect a postcard at every landmark, with a Postcard unlocked moment, milestones on the way and a certificate at the finish. Progress is saved, so a long route can take several walks. The Rewards tab shows what unlocks at each mile.",
+        "GPS walks: the map now follows you smoothly as you walk. Tap the locate button while it follows to turn heading-up on or off."
+      ]
+    },
     {
       "version": "3.0.24",
       "date": "2026-11-30",
