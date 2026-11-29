@@ -1,25 +1,71 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "1d0eff4f16ac2cf24e500762ed50fc75e2e89c96a66c68ffd0919fbe60dbb662",
+  "sha256": "1c182bcad3656e1b36d584d95cc35421ac2a251c764e2a7717ddd353fd428b58",
   "parts": [
-    "bundles/3.0.22/part-001.b64",
-    "bundles/3.0.22/part-002.b64",
-    "bundles/3.0.22/part-003.b64"
+    "bundles/3.0.23/part-001.b64"
   ],
   "changelog": [
     {
-      "version": "3.0.22",
+      "version": "3.0.26",
+      "date": "2026-11-30",
+      "notes": [
+        "A combined update: more of the world to walk, a race against your past self, and a new home training section, without changing Home or the tab bar.",
+        "Run Global now has many more real walks and six bike rides. New Pakistan walks include Peshawar from Qila Bala Hisar along University Road, Islamabad on Srinagar Highway, a Karachi Sea View promenade and a Lahore Canal bank walk, plus the walks already in Islamabad and Lahore.",
+        "New UK walks: a Hyde Park loop, the Thames Path from Tower Bridge to Greenwich, and loops in Bath, York and Manchester, on top of Palace to Tower Bridge and Edinburgh.",
+        "Every everyday virtual walk shows its estimated time at 5 km/h. Times are aimed at a comfortable 30 to 120 minutes on a treadmill. Long favourites such as the Camino and the Hajj path stay as multi-day journeys.",
+        "Each country has a short tagline, a colour and a themed playlist from the free Kevin MacLeod catalogue.",
+        "Race your past self: a ghost replays your personal best, or your last attempt, on a virtual or treadmill walk and on a route you repeat. You get a marker on the map, a live gap (+120 m ahead in lime, or 0:45 behind), a sting when you pass or are passed, a New PB! celebration and a streak. HIT and express sessions can also beat your last score.",
+        "Download all for offline maps now asks first and shows the total size. Maps still save one route at a time. Use Wi-Fi if you can.",
+        "Activity has Home Based Activities: a short quiz, then guided timed dumbbell sessions (no set or weight tracking), 15-minute express walks, rides and jumps, a rest-day mobility session, and HIT, a short daily mission chain with a streak.",
+        "Stats has a muscle heat map from all the activity you log. Today on Activity shows a simple 'Walk X mi' and 'eat ~Y cal today', in miles and kg, with the formulas kept in the background.",
+        "Game sounds and haptics, in Settings, also play in Home Based Activities, HIT and express. They stay short and quiet, with a cooldown so they never chatter.",
+        "Outdoor walks and rides get a live GPS map, and you can search for a landmark and walk towards it. On Android you can swipe the live card to change the song. Heart rate from Apple Health, Health Connect or a Mi Band, built-in music, and iPhone now-playing need the next app install from the store."
+      ]
+    },
+    {
+      "version": "3.0.23",
+      "date": "2026-11-30",
+      "notes": [
+        "A combined update: more of the world to walk, a race against your past self, and a new home training section, without changing Home or the tab bar.",
+        "Run Global now has many more real walks and six bike rides. New Pakistan walks include Peshawar from Qila Bala Hisar along University Road, Islamabad on Srinagar Highway, a Karachi Sea View promenade and a Lahore Canal bank walk, plus the walks already in Islamabad and Lahore.",
+        "New UK walks: a Hyde Park loop, the Thames Path from Tower Bridge to Greenwich, and loops in Bath, York and Manchester, on top of Palace to Tower Bridge and Edinburgh.",
+        "Every everyday virtual walk shows its estimated time at 5 km/h. Times are aimed at a comfortable 30 to 120 minutes on a treadmill. Long favourites such as the Camino and the Hajj path stay as multi-day journeys.",
+        "Each country has a short tagline, a colour and a themed playlist from the free Kevin MacLeod catalogue.",
+        "Race your past self: a ghost replays your personal best, or your last attempt, on a virtual or treadmill walk and on a route you repeat. You get a marker on the map, a live gap (+120 m ahead in lime, or 0:45 behind), a sting when you pass or are passed, a New PB! celebration and a streak. HIT and express sessions can also beat your last score.",
+        "Download all for offline maps now asks first and shows the total size. Maps still save one route at a time. Use Wi-Fi if you can.",
+        "Activity has Home Based Activities: a short quiz, then guided timed dumbbell sessions (no set or weight tracking), 15-minute express walks, rides and jumps, a rest-day mobility session, and HIT, a short daily mission chain with a streak.",
+        "Stats has a muscle heat map from all the activity you log. Today on Activity shows a simple 'Walk X mi' and 'eat ~Y cal today', in miles and kg, with the formulas kept in the background.",
+        "Game sounds and haptics, in Settings, also play in Home Based Activities, HIT and express. They stay short and quiet, with a cooldown so they never chatter.",
+        "Outdoor walks and rides get a live GPS map, and you can search for a landmark and walk towards it. On Android you can swipe the live card to change the song. Heart rate from Apple Health, Health Connect or a Mi Band, built-in music, and iPhone now-playing need the next app install from the store."
+      ]
+    },
+    {
+      "version": "3.0.25",
       "date": "2026-11-30",
       "notes": [
         "Run Global replaces World in Workout: 14 real walks, from Rome, Istanbul, Paris and Lahore to Makkah, Petra, the Great Wall and the last 100 km of the Camino. Each has a photo card, a story and its distance in miles and km.",
         "Walk them on a new dark 3D map with a glowing lime route, numbered milestone flags, landmark photo pins and your R moving along with every step. Switch 2D/3D, zoom, recenter, see the whole route, or turn on satellite.",
         "Collect a postcard at every landmark, with a Postcard unlocked moment, milestones on the way and a certificate at the finish. Progress is saved, so a long route can take several walks. The Rewards tab shows what unlocks at each mile.",
-        "GPS walks: the map now follows you smoothly as you walk. Tap the locate button while it follows to turn heading-up on or off.",
-        "The update card shows the download percent with a bar, then Installing, then done or the reason it failed. It has a Skip button and times out instead of hanging.",
-        "Calories never show 0 for a walk that ran: slow or missing speed counts as light walking, with a step-based minimum."
+        "GPS walks: the map now follows you smoothly as you walk. Tap the locate button while it follows to turn heading-up on or off."
+      ]
+    },
+    {
+      "version": "3.0.24",
+      "date": "2026-11-30",
+      "notes": [
+        "Test update: Settings now shows Version 3.0.24 and an \"Update test OK\" line, proving iPhone updates install."
+      ]
+    },
+    {
+      "version": "3.0.22",
+      "date": "2026-11-30",
+      "notes": [
+        "iPhone: updates now really install. The app starts the downloaded update on the next launch, and goes back to the built-in version by itself if an update fails to start twice.",
+        "The update card shows the download percent with a bar, then Installing, then done or the reason it failed. It has a Skip button and times out instead of hanging, and a failed update never loops.",
+        "Calories never show 0 for a walk that ran: slow or missing speed counts as light walking (2.0 METs), with a step-based minimum."
       ]
     },
     {
