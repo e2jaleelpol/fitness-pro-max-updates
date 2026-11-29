@@ -1,14 +1,23 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "4f460c4bdee82c95ef47421968823ce45f77839dd5d427a21c5a4c6b19602b8d",
+  "sha256": "492db6920a9acb654859cf55952bff67247885cb55f37a9614e5cf94ac5f7052",
   "parts": [
-    "bundles/3.0.18/part-001.b64",
-    "bundles/3.0.18/part-002.b64"
+    "bundles/3.0.19/part-001.b64",
+    "bundles/3.0.19/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.19",
+      "date": "2026-11-29",
+      "notes": [
+        "Cycling starts with two choices: Outdoor ride and Indoor gym bike.",
+        "Cycling has its own routes, from about 10 miles to an 80 mile extreme ride. Progress uses a cycling pace, and checkpoints use military names.",
+        "The sprint-shoe R appears on the main headers and the About screen."
+      ]
+    },
     {
       "version": "3.0.18",
       "date": "2026-11-29",
