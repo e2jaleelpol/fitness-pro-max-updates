@@ -1,14 +1,27 @@
 {
-  "version": "3.0.9",
+  "version": "3.0.10",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "71f9f5de7afbb15e9a4514af76128e49bee42a05bfdb1c0306c09cd0e82379e0",
+  "sha256": "41ee52d9f6d052881deac3f7c10d4da34a420c09ade2adeec21d8fd919da272c",
   "parts": [
-    "bundles/3.0.9/part-001.b64",
-    "bundles/3.0.9/part-002.b64"
+    "bundles/3.0.10/part-001.b64",
+    "bundles/3.0.10/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.10",
+      "date": "2026-11-29",
+      "notes": [
+        "World is one mixed list of routes, popular first, with small filters.",
+        "An update restarts itself after it is verified, and waits if a walk is in progress.",
+        "Workout starts with a big Start and an activity picker, then recent activities, then routes. Tabs are Summary, Workout, Activity, and Profile.",
+        "A finished walk shows in Activity, Workout, and Profile, and opens with its path, stats, splits, and calories. Continue resumes an unfinished walk.",
+        "Profile shows lifetime miles, steps, calories, time, workouts, and the longest walk, plus 100, 500, and 1000 mile badges.",
+        "Insights and a weight chart are worked out on the phone.",
+        "Steps, distance, calories, and time each have their own colour, and the route line runs from volt through orange to pink."
+      ]
+    },
     {
       "version": "3.0.9",
       "date": "2026-11-29",
