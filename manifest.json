@@ -1,20 +1,27 @@
 {
-  "version": "3.0.7.2",
+  "version": "3.0.8",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "8d0fb179d6d27e50af2c8ea7fcfb2f6a58cf140b8bcb90351ae57d066a1dd381",
+  "sha256": "7ee6e19149ce5b4402df317655801b5607cf53e8a23d026851644bafa2ec3d56",
   "parts": [
-    "bundles/3.0.7.2/part-001.b64",
-    "bundles/3.0.7.2/part-002.b64"
+    "bundles/3.0.8/part-001.b64",
+    "bundles/3.0.8/part-002.b64"
   ],
   "changelog": [
     {
-      "version": "3.0.7.2",
+      "version": "3.0.8",
       "date": "2026-11-29",
       "notes": [
-        "Start walk stays on the session. If the map or location fails, steps and time still record and the reason stays on screen.",
-        "The version number is on the Summary header and the Profile screen."
+        "Virtual routes include landmark walks across Europe and Pakistan, including Paris, Rome, London, Barcelona, Amsterdam, Berlin, Prague, Kraków, Poznań, the Swiss Alps, and Santorini. Cards show a hero, a flag, and a country filter.",
+        "A walk still starts with the map off, the same as 3.0.7.2. Steps and time record if the map or location is unavailable.",
+        "The map is a detailed street map with names, parks, places, and buildings. Virtual routes follow real footpaths, and a free walk draws the GPS trail.",
+        "Record starts a free GPS walk. On the new app install, steps and GPS keep going with the screen off. The finish screen and a saved walk can edit the report and export a debug file.",
+        "Settings has Calibrate sensors, with a clear success check when the phone is held still or after 20 outdoor steps.",
+        "Stats let you move through days, weeks, months, and years of stored steps.",
+        "An update shows its download progress and restarts onto the new version when you are not in a walk.",
+        "Calories are labeled cal. A live walk shows cal burned so far, including when the panel is minimised.",
+        "Record starts a free GPS walk. The finish screen can edit the report and export a debug file."
       ]
     },
     {
