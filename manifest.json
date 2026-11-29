@@ -1,14 +1,23 @@
 {
-  "version": "3.0.5",
+  "version": "3.0.6",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "484e0d7955cd6d7d19029c5b50722f4fe950a4e2271cc92364a1ecb9ee037fce",
+  "sha256": "34bb853897a879113065300996a9392c6bac5091a5dbab644e9c38b5fdb407cf",
   "parts": [
-    "bundles/3.0.5/part-001.b64",
-    "bundles/3.0.5/part-002.b64"
+    "bundles/3.0.6/part-001.b64",
+    "bundles/3.0.6/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.6",
+      "date": "2026-11-29",
+      "notes": [
+        "Home now shows every step from today, including ones taken outside a walk.",
+        "The number updates while the app is open and catches up when you come back.",
+        "A walk still shows only the steps since you pressed Start. Those steps are already inside the home total."
+      ]
+    },
     {
       "version": "3.0.5",
       "date": "2026-11-28",
