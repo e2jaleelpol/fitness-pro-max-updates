@@ -1,14 +1,22 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "67753d122db3302cc51d37a6ae3e02a9310619ce81a11afeb0a511ffbd982504",
+  "sha256": "fb3ffca129c0aebc511eb44152309cc52c0e4be5da8b40dc25b25b4f44f7de33",
   "parts": [
-    "bundles/3.0.15/part-001.b64",
-    "bundles/3.0.15/part-002.b64"
+    "bundles/3.0.16/part-001.b64",
+    "bundles/3.0.16/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.16",
+      "date": "2026-11-29",
+      "notes": [
+        "The four tabs share the full width of the bar. Each icon sits in a rounded pill, with its label underneath.",
+        "A downloaded update applies while the app is open. If a walk is in progress it is saved first and continues after the reload."
+      ]
+    },
     {
       "version": "3.0.15",
       "date": "2026-11-29",
