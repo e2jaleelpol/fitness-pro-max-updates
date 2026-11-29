@@ -1,14 +1,23 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "38fac2b45254147599ae2d7ca04060603c53322c11be64709d9bc1fd74f5c54f",
+  "sha256": "d667e9396921b7dc75fbc5d4ccc519a711ff4fc0b628608dc1e83b98c9dff69e",
   "parts": [
-    "bundles/3.0.11/part-001.b64",
-    "bundles/3.0.11/part-002.b64"
+    "bundles/3.0.12/part-001.b64",
+    "bundles/3.0.12/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.12",
+      "date": "2026-11-29",
+      "notes": [
+        "A live walk starts as a slim volt strip. Tap the handle to expand it. The route progress is a thin line, and the tabs stay hidden until the walk ends.",
+        "The finish screen has a sticky X and Done. Either one, or the Android back button, saves the walk and opens Summary.",
+        "Settings has Diagnostics, with a shareable report of permissions, sensors, GPS fixes, step sources, and the session log."
+      ]
+    },
     {
       "version": "3.0.11",
       "date": "2026-11-29",
