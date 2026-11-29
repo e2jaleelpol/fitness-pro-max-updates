@@ -1,14 +1,22 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "0c6533a124715bbd69ba8587936d2f9cad9756e8e96e8ecedd60db272ec31ab7",
+  "sha256": "67753d122db3302cc51d37a6ae3e02a9310619ce81a11afeb0a511ffbd982504",
   "parts": [
-    "bundles/3.0.14/part-001.b64",
-    "bundles/3.0.14/part-002.b64"
+    "bundles/3.0.15/part-001.b64",
+    "bundles/3.0.15/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.15",
+      "date": "2026-11-29",
+      "notes": [
+        "The bottom tabs are easier to hit. The bar is taller, the icons are larger, and each tab fills its slot.",
+        "Back, close, menu, and expand buttons stay at least 48dp, including on smaller phones."
+      ]
+    },
     {
       "version": "3.0.14",
       "date": "2026-11-29",
