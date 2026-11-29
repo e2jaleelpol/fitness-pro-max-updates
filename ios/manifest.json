@@ -1,14 +1,25 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "de2fa56283285963f8bae10e539ae6a22e24b39679aa1fe8ff8c5140eefc118e",
+  "sha256": "c02a27c8e0759330e398b3ecf89f5580e324626334615049685f6c5cb6168c03",
   "parts": [
-    "../bundles/ios/3.0.20/part-001.b64",
-    "../bundles/ios/3.0.20/part-002.b64"
+    "../bundles/ios/3.0.21/part-001.b64",
+    "../bundles/ios/3.0.21/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.21",
+      "date": "2026-11-30",
+      "notes": [
+        "New Health tools on the Summary screen: your BMI on a colored WHO scale, how many kg to the next lower band and to a healthy BMI, and a BMI calculator with kg, feet and inches or cm, age and sex.",
+        "A calorie calculator: maintenance calories, what to eat each day to lose 0.25 to 1 kg a week or a set amount by a date, the goal date, a safety floor, protein and water, and how many miles to walk or ride instead.",
+        "Log weight right on the Weight card, one weigh-in per day. It shows the change since the last entry, over 7 days and since you started, with a 7-day trend line. Tap the BMI card to open the BMI breakdown.",
+        "Workouts start with a big 3-2-1-GO countdown, a tick each second and a GO flash into the live screen. Finishing pops a check badge with the done sound.",
+        "Buttons give a light tap sound on Android and a haptic tap on both phones. Turn them off with Sounds and Haptics in Settings."
+      ]
+    },
     {
       "version": "3.0.20",
       "date": "2026-11-30",
