@@ -1,14 +1,22 @@
 {
-  "version": "3.0.6",
+  "version": "3.0.7",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "34bb853897a879113065300996a9392c6bac5091a5dbab644e9c38b5fdb407cf",
+  "sha256": "c6ff1ce3e0693131528896afe352db334a8c56b5e5893bc99b80a9f514f384e3",
   "parts": [
-    "bundles/3.0.6/part-001.b64",
-    "bundles/3.0.6/part-002.b64"
+    "bundles/3.0.7/part-001.b64",
+    "bundles/3.0.7/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.7",
+      "date": "2026-11-29",
+      "notes": [
+        "New Summary home page with today's steps, distance, sessions, awards, and trends.",
+        "Live walks use a full-screen map, a collapsible stats sheet, and a finish screen with route highlights."
+      ]
+    },
     {
       "version": "3.0.6",
       "date": "2026-11-29",
