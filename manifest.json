@@ -1,14 +1,27 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "252be1f62b8b54ff384fbabbc04d5ce26baa46f2f646d2a6ebfc084b4e72bcee",
+  "sha256": "1d0eff4f16ac2cf24e500762ed50fc75e2e89c96a66c68ffd0919fbe60dbb662",
   "parts": [
-    "bundles/3.0.21/part-001.b64",
-    "bundles/3.0.21/part-002.b64"
+    "bundles/3.0.22/part-001.b64",
+    "bundles/3.0.22/part-002.b64",
+    "bundles/3.0.22/part-003.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.22",
+      "date": "2026-11-30",
+      "notes": [
+        "Run Global replaces World in Workout: 14 real walks, from Rome, Istanbul, Paris and Lahore to Makkah, Petra, the Great Wall and the last 100 km of the Camino. Each has a photo card, a story and its distance in miles and km.",
+        "Walk them on a new dark 3D map with a glowing lime route, numbered milestone flags, landmark photo pins and your R moving along with every step. Switch 2D/3D, zoom, recenter, see the whole route, or turn on satellite.",
+        "Collect a postcard at every landmark, with a Postcard unlocked moment, milestones on the way and a certificate at the finish. Progress is saved, so a long route can take several walks. The Rewards tab shows what unlocks at each mile.",
+        "GPS walks: the map now follows you smoothly as you walk. Tap the locate button while it follows to turn heading-up on or off.",
+        "The update card shows the download percent with a bar, then Installing, then done or the reason it failed. It has a Skip button and times out instead of hanging.",
+        "Calories never show 0 for a walk that ran: slow or missing speed counts as light walking, with a step-based minimum."
+      ]
+    },
     {
       "version": "3.0.21",
       "date": "2026-11-30",
