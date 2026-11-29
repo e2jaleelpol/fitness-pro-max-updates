@@ -1,14 +1,22 @@
 {
-  "version": "3.0.7.1",
+  "version": "3.0.7.2",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "4bef844c4b78b204393394be42b9934c60892b68818e4a38bdaee7a185c90a69",
+  "sha256": "8d0fb179d6d27e50af2c8ea7fcfb2f6a58cf140b8bcb90351ae57d066a1dd381",
   "parts": [
-    "bundles/3.0.7.1/part-001.b64",
-    "bundles/3.0.7.1/part-002.b64"
+    "bundles/3.0.7.2/part-001.b64",
+    "bundles/3.0.7.2/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.7.2",
+      "date": "2026-11-29",
+      "notes": [
+        "Start walk stays on the session. If the map or location fails, steps and time still record and the reason stays on screen.",
+        "The version number is on the Summary header and the Profile screen."
+      ]
+    },
     {
       "version": "3.0.7.1",
       "date": "2026-11-29",
