@@ -1,11 +1,30 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.24",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "parts": [],
-  "note": "Paused: the installed iOS build cannot apply JavaScript updates. The next IPA ships 3.0.21 built in.",
+  "sha256": "9f2f416be45658b7d4672e943bff63692a2c9a51b6e3a0176cd52aae6ded0f56",
+  "parts": [
+    "../bundles/ios/3.0.24/part-001.b64",
+    "../bundles/ios/3.0.24/part-002.b64"
+  ],
   "changelog": [
+    {
+      "version": "3.0.24",
+      "date": "2026-11-30",
+      "notes": [
+        "Test update: Settings now shows Version 3.0.24 and an \"Update test OK\" line, proving iPhone updates install."
+      ]
+    },
+    {
+      "version": "3.0.22",
+      "date": "2026-11-30",
+      "notes": [
+        "iPhone: updates now really install. The app starts the downloaded update on the next launch, and goes back to the built-in version by itself if an update fails to start twice.",
+        "The update card shows the download percent with a bar, then Installing, then done or the reason it failed. It has a Skip button and times out instead of hanging, and a failed update never loops.",
+        "Calories never show 0 for a walk that ran: slow or missing speed counts as light walking (2.0 METs), with a step-based minimum."
+      ]
+    },
     {
       "version": "3.0.21",
       "date": "2026-11-30",
