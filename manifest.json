@@ -1,14 +1,22 @@
 {
-  "version": "3.0.7",
+  "version": "3.0.7.1",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "c6ff1ce3e0693131528896afe352db334a8c56b5e5893bc99b80a9f514f384e3",
+  "sha256": "4bef844c4b78b204393394be42b9934c60892b68818e4a38bdaee7a185c90a69",
   "parts": [
-    "bundles/3.0.7/part-001.b64",
-    "bundles/3.0.7/part-002.b64"
+    "bundles/3.0.7.1/part-001.b64",
+    "bundles/3.0.7.1/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.7.1",
+      "date": "2026-11-29",
+      "notes": [
+        "Walk, Run, and Treadmill start a walk again. Virtual routes opens the route list instead of Home.",
+        "If the 3D map fails, the walk stays on a flat map. If the map fails entirely, steps, time, and distance keep recording."
+      ]
+    },
     {
       "version": "3.0.7",
       "date": "2026-11-29",
