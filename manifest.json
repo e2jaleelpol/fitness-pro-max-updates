@@ -1,15 +1,40 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "eb084d05c2b84bce76b61b84231dc3cbdfafb45e457784667d356cdb0d11c01d",
+  "sha256": "b6c9a446ccf228018bcc1da1a41c5918f038b1013818d0f7677f8c264c1ad445",
   "parts": [
-    "bundles/3.0.24/part-001.b64"
+    "bundles/3.0.25/part-001.b64"
   ],
   "changelog": [
     {
-      "version": "3.0.24",
+      "version": "3.0.25",
+      "date": "2026-11-30",
+      "notes": [
+        "Maps always stream when you have a signal. The buttons to download and save a route\u2019s map are gone, on iPhone and Android \u2014 including Download all, the Settings page for it, and the Offline chip on journey cards.",
+        "Run Global walks and rides are unchanged. Home and the tab bar are unchanged."
+      ]
+    },
+    {
+      "version": "3.0.29",
+      "date": "2026-11-30",
+      "notes": [
+        "Maps always stream when you have a signal. The buttons to download and save a route\u2019s map are gone, on iPhone and Android \u2014 including Download all, the Settings page for it, and the Offline chip on journey cards.",
+        "Run Global walks and rides are unchanged. Home and the tab bar are unchanged."
+      ]
+    },
+    {
+      "version": "3.0.28",
+      "date": "2026-11-30",
+      "notes": [
+        "On iPhone, Download and Download all for offline maps are turned off, so they cannot crash the app. The last update still crashed, even for a single route, and that crash is inside the phone\u2019s map and file code, not something a software update can safely work around.",
+        "Run Global still streams the map as usual when you have a signal. Walks, rides and the routes themselves are unchanged.",
+        "Saving maps for use with no signal, with the maps already inside the app, needs the next iPhone app install from the store."
+      ]
+    },
+    {
+      "version": "3.0.27",
       "date": "2026-11-30",
       "notes": [
         "A serious fix for the things that felt unfinished, without changing Home or the tab bar.",
@@ -25,7 +50,7 @@
       ]
     },
     {
-      "version": "3.0.27",
+      "version": "3.0.24",
       "date": "2026-11-30",
       "notes": [
         "A serious fix for the things that felt unfinished, without changing Home or the tab bar.",
