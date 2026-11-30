@@ -1,13 +1,29 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "80dd50408373b0c9a7c7be00d457506f02bfbcc46601f4789fd35cf8acc88cf6",
+  "sha256": "d63136d0032a793e1b6396f9a814754910070d833ecaf65065311502dd323dfa",
   "parts": [
-    "../bundles/ios/3.0.28/part-001.b64"
+    "../bundles/ios/3.0.29/part-001.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.29",
+      "date": "2026-11-30",
+      "notes": [
+        "Maps always stream when you have a signal. The buttons to download and save a route’s map are gone, on iPhone and Android — including Download all, the Settings page for it, and the Offline chip on journey cards.",
+        "Run Global walks and rides are unchanged. Home and the tab bar are unchanged."
+      ]
+    },
+    {
+      "version": "3.0.25",
+      "date": "2026-11-30",
+      "notes": [
+        "Maps always stream when you have a signal. The buttons to download and save a route’s map are gone, on iPhone and Android — including Download all, the Settings page for it, and the Offline chip on journey cards.",
+        "Run Global walks and rides are unchanged. Home and the tab bar are unchanged."
+      ]
+    },
     {
       "version": "3.0.28",
       "date": "2026-11-30",
