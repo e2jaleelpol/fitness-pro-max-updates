@@ -1,13 +1,22 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "b3aab6ecda0c1ce9b465292382ecae4adf9604c95b4a4d3b6f62c0467ed723ea",
+  "sha256": "80dd50408373b0c9a7c7be00d457506f02bfbcc46601f4789fd35cf8acc88cf6",
   "parts": [
-    "../bundles/ios/3.0.27/part-001.b64"
+    "../bundles/ios/3.0.28/part-001.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.28",
+      "date": "2026-11-30",
+      "notes": [
+        "On iPhone, Download and Download all for offline maps are turned off, so they cannot crash the app. The last update still crashed, even for a single route, and that crash is inside the phone’s map and file code, not something a software update can safely work around.",
+        "Run Global still streams the map as usual when you have a signal. Walks, rides and the routes themselves are unchanged.",
+        "Saving maps for use with no signal, with the maps already inside the app, needs the next iPhone app install from the store."
+      ]
+    },
     {
       "version": "3.0.27",
       "date": "2026-11-30",
