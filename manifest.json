@@ -1,13 +1,45 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "1c182bcad3656e1b36d584d95cc35421ac2a251c764e2a7717ddd353fd428b58",
+  "sha256": "eb084d05c2b84bce76b61b84231dc3cbdfafb45e457784667d356cdb0d11c01d",
   "parts": [
-    "bundles/3.0.23/part-001.b64"
+    "bundles/3.0.24/part-001.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.24",
+      "date": "2026-11-30",
+      "notes": [
+        "A serious fix for the things that felt unfinished, without changing Home or the tab bar.",
+        "Tapping Download for an offline map no longer crashes on iPhone. You get a clear sheet: this route or all routes, with the size, a Wi-Fi note, cancel and delete, a progress bar, and Resume if it stops halfway. A failed download shows an error you can retry. It should never take the app down.",
+        "Dumbbells are now real muscle-targeted sessions by body part: Chest, Back, Shoulders, Biceps, Triceps, Legs and Core. Each option has real exercise names, a movement picture, 14 reps, two sets, a rest timer, form cues and a next-up preview.",
+        "Chest Option 1 is a beginner session of about 10 minutes: Incline Dumbbell Press (upper chest), Flat Dumbbell Press (mid), Decline Dumbbell Press (lower) and Flat Dumbbell Fly (whole chest), with a chest diagram and home tips if you have no bench \u2014 pillows or a couch for incline, a glute-bridge or feet on a couch for decline, or a floor press.",
+        "Two more beginner chest options in the same style: Floor Press, Squeeze Press, Incline Fly and Pullover; and Alternating Floor Press, Close-Grip Press, Low-to-High Fly and a Push-Up (knees are fine).",
+        "15-minute HIIT is now military-style bodyweight circuits: Boot Camp, Fat Burner, Leg Blaster, Core Crusher and Full Body. One move at a time, a big timer, a short rest, then the next. Jumping jacks, squats, burpees, high knees, mountain climbers, push-ups, lunges, plank and squat jumps. No dance steps.",
+        "Today's mission is a clear vertical timeline: a 5-minute easy warm-up walk, Chest Option 1, a Boot Camp HIIT burst, and a 5-minute cool-down walk. Each step says what to do and why. Open a walk, a dumbbell session or HIIT from the step. Skip if you need to \u2014 only finished steps count. You finish with a Good Work screen (time, calories, XP, steps) and confetti.",
+        "Workout history, mission progress, dumbbell sessions, XP and personal bests are saved and still there after you close the app.",
+        "On Android, the workout screens have next, previous and play for the music already running, and you can swipe the card. Short tones play for the 3-2-1 countdown, rest over, a finished set, XP and a personal best.",
+        "On iPhone, those short tones and in-app music controls need the next app install from the store. Haptics work now. Use Control Center for music. Settings explains this clearly."
+      ]
+    },
+    {
+      "version": "3.0.27",
+      "date": "2026-11-30",
+      "notes": [
+        "A serious fix for the things that felt unfinished, without changing Home or the tab bar.",
+        "Tapping Download for an offline map no longer crashes on iPhone. You get a clear sheet: this route or all routes, with the size, a Wi-Fi note, cancel and delete, a progress bar, and Resume if it stops halfway. A failed download shows an error you can retry. It should never take the app down.",
+        "Dumbbells are now real muscle-targeted sessions by body part: Chest, Back, Shoulders, Biceps, Triceps, Legs and Core. Each option has real exercise names, a movement picture, 14 reps, two sets, a rest timer, form cues and a next-up preview.",
+        "Chest Option 1 is a beginner session of about 10 minutes: Incline Dumbbell Press (upper chest), Flat Dumbbell Press (mid), Decline Dumbbell Press (lower) and Flat Dumbbell Fly (whole chest), with a chest diagram and home tips if you have no bench \u2014 pillows or a couch for incline, a glute-bridge or feet on a couch for decline, or a floor press.",
+        "Two more beginner chest options in the same style: Floor Press, Squeeze Press, Incline Fly and Pullover; and Alternating Floor Press, Close-Grip Press, Low-to-High Fly and a Push-Up (knees are fine).",
+        "15-minute HIIT is now military-style bodyweight circuits: Boot Camp, Fat Burner, Leg Blaster, Core Crusher and Full Body. One move at a time, a big timer, a short rest, then the next. Jumping jacks, squats, burpees, high knees, mountain climbers, push-ups, lunges, plank and squat jumps. No dance steps.",
+        "Today's mission is a clear vertical timeline: a 5-minute easy warm-up walk, Chest Option 1, a Boot Camp HIIT burst, and a 5-minute cool-down walk. Each step says what to do and why. Open a walk, a dumbbell session or HIIT from the step. Skip if you need to \u2014 only finished steps count. You finish with a Good Work screen (time, calories, XP, steps) and confetti.",
+        "Workout history, mission progress, dumbbell sessions, XP and personal bests are saved and still there after you close the app.",
+        "On Android, the workout screens have next, previous and play for the music already running, and you can swipe the card. Short tones play for the 3-2-1 countdown, rest over, a finished set, XP and a personal best.",
+        "On iPhone, those short tones and in-app music controls need the next app install from the store. Haptics work now. Use Control Center for music. Settings explains this clearly."
+      ]
+    },
     {
       "version": "3.0.26",
       "date": "2026-11-30",
@@ -50,13 +82,6 @@
         "Walk them on a new dark 3D map with a glowing lime route, numbered milestone flags, landmark photo pins and your R moving along with every step. Switch 2D/3D, zoom, recenter, see the whole route, or turn on satellite.",
         "Collect a postcard at every landmark, with a Postcard unlocked moment, milestones on the way and a certificate at the finish. Progress is saved, so a long route can take several walks. The Rewards tab shows what unlocks at each mile.",
         "GPS walks: the map now follows you smoothly as you walk. Tap the locate button while it follows to turn heading-up on or off."
-      ]
-    },
-    {
-      "version": "3.0.24",
-      "date": "2026-11-30",
-      "notes": [
-        "Test update: Settings now shows Version 3.0.24 and an \"Update test OK\" line, proving iPhone updates install."
       ]
     },
     {
@@ -198,7 +223,7 @@
       "version": "3.0.8",
       "date": "2026-11-29",
       "notes": [
-        "Virtual routes include landmark walks across Europe and Pakistan, including Paris, Rome, London, Barcelona, Amsterdam, Berlin, Prague, Kraków, Poznań, the Swiss Alps, and Santorini. Cards show a hero, a flag, and a country filter.",
+        "Virtual routes include landmark walks across Europe and Pakistan, including Paris, Rome, London, Barcelona, Amsterdam, Berlin, Prague, Krak\u00f3w, Pozna\u0144, the Swiss Alps, and Santorini. Cards show a hero, a flag, and a country filter.",
         "A walk still starts with the map off, the same as 3.0.7.2. Steps and time record if the map or location is unavailable.",
         "The map is a detailed street map with names, parks, places, and buildings. Virtual routes follow real footpaths, and a free walk draws the GPS trail.",
         "Record starts a free GPS walk. On the new app install, steps and GPS keep going with the screen off. The finish screen and a saved walk can edit the report and export a debug file.",
