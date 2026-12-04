@@ -1,14 +1,52 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "1136228f676f22e64adb4b76f3a6113a5989d7e845d8859c289aac9ed8a68970",
+  "sha256": "67d521837fffadaa3f464fea8c53ae8ddd47559f7bcb113b2fbb8124a2f99bde",
   "parts": [
-    "bundles/3.0.27/part-001.b64",
-    "bundles/3.0.27/part-002.b64"
+    "bundles/3.0.28/part-001.b64",
+    "bundles/3.0.28/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.32",
+      "date": "2026-12-04",
+      "notes": [
+        "Five clear tabs, in order: Summary, Workout, Activity, Progress, Profile.",
+        "New Progress tab: your rings (miles, calories burned, calories to eat), your weight target, BMI, weight log, and compact Stats, Badges and Records entries.",
+        "Setting a target is now three taps: steppers for age, height, weight and kg (no typing), and a real calendar with 4, 8, 12 week and 6 month quick picks.",
+        "Safe by design: weight loss is capped at about 1% of your bodyweight a week (0.5-1 kg), calories never go below 1,500 (men) or 1,200 (women), and a date that is too soon gets a gentle warning and a one-tap safe date.",
+        "Saving a weight target no longer changes your daily step goal. Steps only change when you tap Use the suggested steps, and suggestions rise by at most 1,000 at a time.",
+        "Everything that looks tappable opens something: each ring, the steps and distance cards, BMI and missions open a detail screen with 14 days of history, a chart and how it is worked out.",
+        "Workout tab in numbered sections: 1 Outdoor, 2 Treadmill (or Indoor for cycling), 3 History, 4 Routes and adventures.",
+        "Dumbbell and home workout entry points removed. Your saved data from them is kept.",
+        "Badges and stats are hidden from the main screens and open only from the compact Stats and Badges buttons in Progress.",
+        "Profile is just you: personal details and Settings.",
+        "Settings regrouped: Appearance, Units and body, Workouts and sounds, Notifications, Data and backup, About, Advanced.",
+        "Your theme colour now shows on Summary (rings, cards, numbers, Record button) and on the tab bar.",
+        "Health tools in four sections: Body (BMI, healthy weight range, body fat estimate), Energy and nutrition (calories, protein, water), Heart (heart-rate zones), Running and walking (pace and finish times). Each shows how it is calculated."
+      ]
+    },
+    {
+      "version": "3.0.28",
+      "date": "2026-12-04",
+      "notes": [
+        "Five clear tabs, in order: Summary, Workout, Activity, Progress, Profile.",
+        "New Progress tab: your rings (miles, calories burned, calories to eat), your weight target, BMI, weight log, and compact Stats, Badges and Records entries.",
+        "Setting a target is now three taps: steppers for age, height, weight and kg (no typing), and a real calendar with 4, 8, 12 week and 6 month quick picks.",
+        "Safe by design: weight loss is capped at about 1% of your bodyweight a week (0.5-1 kg), calories never go below 1,500 (men) or 1,200 (women), and a date that is too soon gets a gentle warning and a one-tap safe date.",
+        "Saving a weight target no longer changes your daily step goal. Steps only change when you tap Use the suggested steps, and suggestions rise by at most 1,000 at a time.",
+        "Everything that looks tappable opens something: each ring, the steps and distance cards, BMI and missions open a detail screen with 14 days of history, a chart and how it is worked out.",
+        "Workout tab in numbered sections: 1 Outdoor, 2 Treadmill (or Indoor for cycling), 3 History, 4 Routes and adventures.",
+        "Dumbbell and home workout entry points removed. Your saved data from them is kept.",
+        "Badges and stats are hidden from the main screens and open only from the compact Stats and Badges buttons in Progress.",
+        "Profile is just you: personal details and Settings.",
+        "Settings regrouped: Appearance, Units and body, Workouts and sounds, Notifications, Data and backup, About, Advanced.",
+        "Your theme colour now shows on Summary (rings, cards, numbers, Record button) and on the tab bar.",
+        "Health tools in four sections: Body (BMI, healthy weight range, body fat estimate), Energy and nutrition (calories, protein, water), Heart (heart-rate zones), Running and walking (pace and finish times). Each shows how it is calculated."
+      ]
+    },
     {
       "version": "3.0.31",
       "date": "2026-12-04",
