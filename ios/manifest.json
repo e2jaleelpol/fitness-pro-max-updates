@@ -1,13 +1,49 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "d63136d0032a793e1b6396f9a814754910070d833ecaf65065311502dd323dfa",
+  "sha256": "dd65eb0b3cc465d2db834c493fca1d395bed6ea6d4242916832525aa0a2db601",
   "parts": [
-    "../bundles/ios/3.0.29/part-001.b64"
+    "../bundles/ios/3.0.30/part-001.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.30",
+      "date": "2026-12-04",
+      "notes": [
+        "Adventures (Activity › Adventures): every route sorted into Easy, Medium, Hard and Ultra, with walk and ride lists. Nothing is locked; the app just suggests the next level once you have finished a few.",
+        "New long-distance trails at their official lengths: the West Highland Way, Hadrian’s Wall Path, the Milford Track and the Grand Canyon, plus shorter sections of each. Every walk adds up, so you can do them over days or weeks with Save & continue later.",
+        "Airport walks for Minneapolis–Saint Paul, Dallas Fort Worth, Heathrow and Singapore Changi, with simple safety notes.",
+        "Each card says honestly what its distance is: measured, along the streets, a sketch, or the official distance. Near-duplicate routes are folded under one card as other versions.",
+        "Missions instead of daily quests: a steps goal for today, active days for the week and distance for the month, set from your own recent walks. A rest day counts toward the week.",
+        "XP for every half kilometre and every kilometre during a walk (with a daily limit), for landmarks, and for finishing an adventure. Celebrations wait until the walk is over. Your level now has a colour.",
+        "Optional reminders with quiet hours. They never show during a workout.",
+        "A local coach: a suggested goal for today and a short weekly report, worked out on the phone from your own walks.",
+        "An optional spoken coach during walks: splits, time and pace.",
+        "Body (turn it on in Settings › Reminders and coach): weight trend, a safe projection to your target, milestones and optional measurements.",
+        "Settings › Import workouts: paste a GPX or a CSV export from another app. Duplicates are skipped, and each import can be undone. Imported workouts don’t earn XP.",
+        "Walks interrupted by closing the app now come back paused instead of being lost. Nothing you have saved is changed."
+      ]
+    },
+    {
+      "version": "3.0.26",
+      "date": "2026-12-04",
+      "notes": [
+        "Adventures (Activity › Adventures): every route sorted into Easy, Medium, Hard and Ultra, with walk and ride lists. Nothing is locked; the app just suggests the next level once you have finished a few.",
+        "New long-distance trails at their official lengths: the West Highland Way, Hadrian’s Wall Path, the Milford Track and the Grand Canyon, plus shorter sections of each. Every walk adds up, so you can do them over days or weeks with Save & continue later.",
+        "Airport walks for Minneapolis–Saint Paul, Dallas Fort Worth, Heathrow and Singapore Changi, with simple safety notes.",
+        "Each card says honestly what its distance is: measured, along the streets, a sketch, or the official distance. Near-duplicate routes are folded under one card as other versions.",
+        "Missions instead of daily quests: a steps goal for today, active days for the week and distance for the month, set from your own recent walks. A rest day counts toward the week.",
+        "XP for every half kilometre and every kilometre during a walk (with a daily limit), for landmarks, and for finishing an adventure. Celebrations wait until the walk is over. Your level now has a colour.",
+        "Optional reminders with quiet hours. They never show during a workout.",
+        "A local coach: a suggested goal for today and a short weekly report, worked out on the phone from your own walks.",
+        "An optional spoken coach during walks: splits, time and pace.",
+        "Body (turn it on in Settings › Reminders and coach): weight trend, a safe projection to your target, milestones and optional measurements.",
+        "Settings › Import workouts: paste a GPX or a CSV export from another app. Duplicates are skipped, and each import can be undone. Imported workouts don’t earn XP.",
+        "Walks interrupted by closing the app now come back paused instead of being lost. Nothing you have saved is changed."
+      ]
+    },
     {
       "version": "3.0.29",
       "date": "2026-11-30",
