@@ -1,13 +1,68 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "runtimeVersion": "3.0.0",
   "channel": "production",
   "encoding": "gzip+base64",
-  "sha256": "dd65eb0b3cc465d2db834c493fca1d395bed6ea6d4242916832525aa0a2db601",
+  "sha256": "21dac78fff976b662851f5c773a662e0efa0f55e7882e0f6a58a3731409e94cf",
   "parts": [
-    "../bundles/ios/3.0.30/part-001.b64"
+    "../bundles/ios/3.0.31/part-001.b64",
+    "../bundles/ios/3.0.31/part-002.b64"
   ],
   "changelog": [
+    {
+      "version": "3.0.31",
+      "date": "2026-12-04",
+      "notes": [
+        "Profile is now “me + today”: animated rings for miles walked, calories burned and calories left to eat, each showing done and remaining. They count down live and reset at midnight.",
+        "Edit targets in Profile: lose, gain or keep your weight, how many kg and by when. You see your BMI and the healthy range for your height, a realistic pace (about 0.5–1 kg a week at most) and a gentle note if the date is too soon. Rings update as you type.",
+        "A one-time “Your targets” screen after this update: your details (skippable), with daily and weekly targets made from your own recent days.",
+        "One source of truth: Home, Activity, Stats, Profile and missions all read the same numbers, so they always match. The daily steps mission is your Profile target.",
+        "Coach removed. The weekly report stays on Activity, which is now grouped into Keep going, Missions, This week, Train at home, Badges and History.",
+        "Adventures: a country filter (All, Pakistan, UK, USA, Airports and every other country) that works with the tiers, plus an All tier. Countries take turns at the top so the list is international. The World and Run Global lists have country chips too.",
+        "28 new themed virtual routes in the UK, USA, Europe, Asia, the Middle East, Africa, Australia and South America, from 6 to 268 miles. They are labelled Themed virtual route, not mapped paths.",
+        "During a workout: the path you have covered is drawn in blue and survives pause and resume; a ghost runs at your best pace from any recorded workout (imports, multi-day sittings and impossible speeds are left out) and shows the gap in distance and time; landmarks are a small note and the postcard waits until you finish.",
+        "Small in-workout cues: a landmark 1 km ahead, 500 m to your next reward, and 25/50/75/90% done.",
+        "Personal records (longest, longest time, fastest pace, most steps in a day, best week) with +25 XP each, +15 XP for coming back to an unfinished adventure, and a new Records and certificates screen with Ultra certificates and collection milestones.",
+        "Reminders can now say something true and useful: your paused Ultra, a welcome back, or this week’s active days. Each type has its own switch.",
+        "Audio coach every ½ km, 1 km, ½ mile or 1 mile, and time check-ins up to every 30 minutes.",
+        "Settings are grouped: You, Workout & audio, Notifications, Body (optional), Your data & backup, Experiments & advanced, About.",
+        "Experiments & research: on-phone tests of milestone spacing, XP per km, reminder rhythm and the featured challenge, with their numbers and what the research says. Nothing is uploaded.",
+        "Prepared but switched off: clubs and leaderboards, real routes near you, and premium switches (nothing is locked).",
+        "Indoor and outdoor never mix: an outdoor walk, run or ride shows no treadmill or gym-bike options, and a treadmill or gym-bike workout shows no outdoor ones. Only a virtual route asks once, before Start, how you will do it.",
+        "Your theme now colours every screen and the tab bar, not just Settings. Runathon lime stays the default; the logo stays as it is.",
+        "A “Your next step” card at the top of Activity: one clear thing to do now (steps left and minutes, a paused workout, or this week’s goal) with a filling progress bar and a friendly line.",
+        "Daily steps reminder: “You were at 3,200 steps… about 50 more minutes hits 8,000.” Skipped once you reach your goal. Paused-workout reminders now cover any workout you saved to continue. Quiet hours and the off switch are respected.",
+        "Fixes: the Walk option on the fallback Workout screen started a treadmill session; the “What’s new” sheet ignored your theme.",
+        "Coming with the next app install: Live Activity, a richer Android notification, Apple Health and Health Connect, Strava, picking GPX files, and lowering music while the coach speaks."
+      ]
+    },
+    {
+      "version": "3.0.27",
+      "date": "2026-12-04",
+      "notes": [
+        "Profile is now “me + today”: animated rings for miles walked, calories burned and calories left to eat, each showing done and remaining. They count down live and reset at midnight.",
+        "Edit targets in Profile: lose, gain or keep your weight, how many kg and by when. You see your BMI and the healthy range for your height, a realistic pace (about 0.5–1 kg a week at most) and a gentle note if the date is too soon. Rings update as you type.",
+        "A one-time “Your targets” screen after this update: your details (skippable), with daily and weekly targets made from your own recent days.",
+        "One source of truth: Home, Activity, Stats, Profile and missions all read the same numbers, so they always match. The daily steps mission is your Profile target.",
+        "Coach removed. The weekly report stays on Activity, which is now grouped into Keep going, Missions, This week, Train at home, Badges and History.",
+        "Adventures: a country filter (All, Pakistan, UK, USA, Airports and every other country) that works with the tiers, plus an All tier. Countries take turns at the top so the list is international. The World and Run Global lists have country chips too.",
+        "28 new themed virtual routes in the UK, USA, Europe, Asia, the Middle East, Africa, Australia and South America, from 6 to 268 miles. They are labelled Themed virtual route, not mapped paths.",
+        "During a workout: the path you have covered is drawn in blue and survives pause and resume; a ghost runs at your best pace from any recorded workout (imports, multi-day sittings and impossible speeds are left out) and shows the gap in distance and time; landmarks are a small note and the postcard waits until you finish.",
+        "Small in-workout cues: a landmark 1 km ahead, 500 m to your next reward, and 25/50/75/90% done.",
+        "Personal records (longest, longest time, fastest pace, most steps in a day, best week) with +25 XP each, +15 XP for coming back to an unfinished adventure, and a new Records and certificates screen with Ultra certificates and collection milestones.",
+        "Reminders can now say something true and useful: your paused Ultra, a welcome back, or this week’s active days. Each type has its own switch.",
+        "Audio coach every ½ km, 1 km, ½ mile or 1 mile, and time check-ins up to every 30 minutes.",
+        "Settings are grouped: You, Workout & audio, Notifications, Body (optional), Your data & backup, Experiments & advanced, About.",
+        "Experiments & research: on-phone tests of milestone spacing, XP per km, reminder rhythm and the featured challenge, with their numbers and what the research says. Nothing is uploaded.",
+        "Prepared but switched off: clubs and leaderboards, real routes near you, and premium switches (nothing is locked).",
+        "Indoor and outdoor never mix: an outdoor walk, run or ride shows no treadmill or gym-bike options, and a treadmill or gym-bike workout shows no outdoor ones. Only a virtual route asks once, before Start, how you will do it.",
+        "Your theme now colours every screen and the tab bar, not just Settings. Runathon lime stays the default; the logo stays as it is.",
+        "A “Your next step” card at the top of Activity: one clear thing to do now (steps left and minutes, a paused workout, or this week’s goal) with a filling progress bar and a friendly line.",
+        "Daily steps reminder: “You were at 3,200 steps… about 50 more minutes hits 8,000.” Skipped once you reach your goal. Paused-workout reminders now cover any workout you saved to continue. Quiet hours and the off switch are respected.",
+        "Fixes: the Walk option on the fallback Workout screen started a treadmill session; the “What’s new” sheet ignored your theme.",
+        "Coming with the next app install: Live Activity, a richer Android notification, Apple Health and Health Connect, Strava, picking GPX files, and lowering music while the coach speaks."
+      ]
+    },
     {
       "version": "3.0.30",
       "date": "2026-12-04",
